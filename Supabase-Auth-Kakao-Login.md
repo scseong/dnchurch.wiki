@@ -1,0 +1,1 @@
+https://supabase.com/docs/guides/auth/managing-user-data?queryGroups=language&language=js#adding-and-retrieving-user-metadata
